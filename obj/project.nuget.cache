@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "J9fAm4oDots=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LapOne MX\\LoginMvcMariaDb\\LoginMvcMariaDb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LapOne MX\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\LapOne MX\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\LapOne MX\\.nuget\\packages\\mysqlconnector\\2.6.0\\mysqlconnector.2.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

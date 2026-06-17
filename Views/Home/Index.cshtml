@@ -1,0 +1,9 @@
+@{
+    ViewData["Title"] = "Página principal";
+}
+
+<h1>Página principal de mi aplicación</h1>
+
+<p>Bienvenido, @User.Identity?.Name</p>
+
+<a asp-controller="Auth" asp-action="Logout">Cerrar sesión</a>
